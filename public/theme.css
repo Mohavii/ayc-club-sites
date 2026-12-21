@@ -222,6 +222,11 @@ a{ color:inherit; }
   letter-spacing:0.02em; color:var(--ink-soft);
 }
 
+.footer-legal{
+  max-width:640px; font-family:var(--font-body); font-size:0.68rem; line-height:1.6;
+  color:var(--ink-soft); opacity:0.8;
+}
+
 /* ===================== SCROLLBAR (subtle) ===================== */
 ::-webkit-scrollbar{ width:10px; height:10px; }
 ::-webkit-scrollbar-track{ background:transparent; }
