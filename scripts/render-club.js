@@ -206,9 +206,9 @@ function renderClubPage(club) {
       <h1 class="hero-title"><span>${escapeHtml(displayName)}</span></h1>
       <p class="hero-sub">Le club de ${escapeHtml(name)}, membre du réseau national de l'Association YOUTH CLUBs. Retrouve ici les événements du club, son Bureau Exécutif Local et ses partenaires.</p>
       <div class="hero-stats">
-        <div class="hero-stat"><b>${escapeHtml(club.founded || "[AAAA]")}</b><span>Année de fondation</span></div>
-        <div class="hero-stat"><b>${escapeHtml(club.memberCount ?? "[N]")}</b><span>Membres actifs</span></div>
-        <div class="hero-stat"><b>${escapeHtml(club.city || "[Ville]")}</b><span>Localisation</span></div>
+        ${club.founded ? `<div class="hero-stat"><b>${escapeHtml(club.founded)}</b><span>Année de fondation</span></div>` : ""}
+        ${club.memberCount ? `<div class="hero-stat"><b>${escapeHtml(club.memberCount)}</b><span>Membres actifs</span></div>` : ""}
+        ${club.city ? `<div class="hero-stat"><b>${escapeHtml(club.city)}</b><span>Localisation</span></div>` : ""}
       </div>
     </div>
   </section>
